@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Portfolio Site</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #bab8b8;
+            color: #333;
+            margin: 0;
+        }
+
+        a{
+            text-decoration: none;
+        }
+
+        a:hover{
+            color: #1b1d1c;
+        }
+
+        .hd{
+            background-color: #555;
+            padding: 10px;
+        }
+
+        .nv{
+            width: 600px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .logo{
+            font-size: 20px;
+            color: #d8d1d1;
+        }
+
+        .nvlinks a{
+            color: #fff;
+            margin-left: 15px;
+        }
+
+        .ct{
+            width: 600px;
+            margin: 20px auto;
+            padding: 15px;
+            background-color: #fff;
+        }
+
+        .st{
+            font-size: 24px;
+            color: #444;
+            border-bottom: 4px solid #ccc;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        .hr{
+            padding: 30px;
+            text-align: center;
+            background-color: #f1eded;
+        }
+
+        .pp{
+            width: 100px;
+            height: 100px;
+            border-radius: 30px;
+            
+            border: 3px ridge #aeabab;
+            margin-bottom: 15px;
+        }
+
+        .name{
+            font-size: 30px;
+            margin: 0;
+        }
+
+        .title{
+            color: #666;
+        }
+
+        .btn{
+            background-color: #777;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            margin: 5px;
+        }
+
+        .btn:hover{
+            background-color: #f1cf10;
+        }
+
+        .g{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .skillitem{
+            text-align: center;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            background-color: #b1aeae;
+        }
+
+        .fg{
+            display: grid;
+            gap: 10px;
+        }
+
+        .txa{
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+
+        .txa_btn{
+            background-color: #555;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .txa_btn:hover{
+            background-color: #333;
+        }
+
+        .ft{
+            text-align: center;
+            padding: 15px;
+            background-color: #333232;
+            color: #bdb8b8;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="hd">
+        <nav class="nv">
+            <div class="logo">MyPage</div>
+            <div class="nvlinks">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hr">
+            <img class="pp" src="d19067d6-8f44-42db-bbd9-ec66d3e43b7e-removebg-preview.png">
+            <p class="name">Vishnu</p>
+            <h1 class="title">Web Developer</h1>
+            <div>
+                <a href="" class="btn">GitHub Link</a>
+                <a href="" class="btn">Email Contact</a>
+            </div>
+        </section>
+
+        <div class="ct">
+            <section id="about">
+                <h2 class="st">About Me</h2>
+                <div>
+                    <p>I am a student learning web development basics. I enjoy simple coding projects and practice every
+                        day.</p>
+                    <p>My current focus is understanding how HTML structures content and how CSS applies styles to make
+                        things look organized.</p>
+                    <p>I am a begineer and currently making my basics strong.</p>
+                </div>
+            </section>
+
+            <section id="skills">
+                <h2 class="st">Skills</h2>
+                <div class="g">
+                    <div class="skillitem">HTML</div>
+                    <div class="skillitem">CSS</div>
+                    <div class="skillitem">JS Basics</div>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2 class="st">Contact</h2>
+                <form class="fg">
+                    <input type="text" placeholder="Name" class="txa">
+                    <input type="email" placeholder="Email" class="txa">
+                    <textarea placeholder="Message" class="txa"></textarea>
+                    <button type="submit" class="txa_btn">Send</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="ft">
+        &copy; 2025 My Simple Page.
+    </footer>
+
+</body>
+
+</html>
